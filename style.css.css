@@ -1,0 +1,78 @@
+
+body {
+  background: #f9f6f2;
+  font-family: 'Segoe UI', Arial, sans-serif;
+  display: flex;
+  height: 100vh;
+  align-items: center;
+  justify-content: center;
+  margin: 0;
+}
+
+.card {
+  background: linear-gradient(135deg, #ffecd2 0%, #fcb69f 100%);
+  box-shadow: 0 8px 24px rgba(44, 62, 80,0.2);
+  border-radius: 16px;
+  width: 370px;
+  padding: 32px 24px 24px 24px;
+  text-align: center;
+  position: relative;
+  animation: float 2s infinite alternate;
+}
+
+@keyframes float {
+  0% { transform: translateY(0); }
+  100% { transform: translateY(-10px); }
+}
+
+.card h1 {
+  font-size: 2.1rem;
+  margin-bottom: 14px;
+  color: #273c75;
+  letter-spacing: 2px;
+  font-weight: bold;
+}
+
+.teacher-emoji {
+  font-size: 3.5rem;
+  margin-bottom: 16px;
+  animation: bounce 1.2s infinite;
+}
+
+@keyframes bounce {
+  0%,100% { transform: translateY(-2px); }
+  50% { transform: translateY(14px); }
+}
+
+.card p {
+  color: #353b48;
+  font-size: 1.15rem;
+  margin-bottom: 22px;
+  margin-top: 0;
+  line-height: 1.5;
+}
+
+.btn {
+  background: #273c75;
+  color: #fff;
+  border: none;
+  padding: 12px 28px;
+  border-radius: 30px;
+  font-size: 1rem;
+  cursor: pointer;
+  font-weight: 500;
+  transition: background 0.2s;
+  box-shadow: 0 2px 6px rgba(44, 62, 80,0.14);
+}
+
+.btn:hover {
+  background: #4078c0;
+}
+
+.message {
+  margin-top: 18px;
+  color: #d35400;
+  font-size: 1.1rem;
+  font-weight: bold;
+  min-height: 28px;
+}
